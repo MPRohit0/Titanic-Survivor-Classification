@@ -5,3 +5,7 @@ Kaggle Getting started competition.
 
 ## Problem Statement
 This Project uses machine learning to predict if a person survives the titanic given data describing them.
+
+
+## Result 
+Achieved Result with Random Forest = 0.77751
